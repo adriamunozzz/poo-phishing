@@ -3,10 +3,10 @@
 Proyecto final de Programación Orientada a Objetos
 
 ## Versión de Java
-- .
+- OpenJDK 25.0.4.1 LTS (Temurin)
 
 ## Compilación y ejecución
-- .
+- 
 
 ## Documentación y pruebas
 - Memoria breve y diagramas UML en la carpeta `docs/`.
